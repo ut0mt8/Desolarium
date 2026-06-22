@@ -2,7 +2,7 @@
 
 *Disable SwiftUI/system feature flags in specific apps.*
 
-A macOS [Ammonia](https://github.com/CoreBedtime/ammonia) tweak that disables chosen feature flags — by default `SwiftUI/Solarium` — in whichever apps you point it at. Built for systems where the Solarium design is enabled globally and you want it off in a few apps. Default target: Finder.
+A macOS [Ammonia](https://github.com/CoreBedtime/ammonia) or playground tweak that disables chosen feature flags — by default `SwiftUI/Solarium` — in whichever apps you point it at. Built for systems where the Solarium design is enabled globally and you want it off in a few apps. Default target: Finder.
 
 ## How it works
 
@@ -51,4 +51,4 @@ The patch bails on its own if the target function's prologue isn't trivially rel
 - Confirmed working on macOS 26 (Tahoe).
 - Changing the whitelist or flag list takes effect when the target app is **relaunched**.
 - The flag match is an exact `SwiftUI`/`Solarium` comparison.
-- Expanded-toolbar styling is handled elsewhere (e.g. Brutalium).
+
